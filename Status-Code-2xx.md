@@ -1,4 +1,4 @@
-## Status Code 2xx (Success)
+## 2xx = Success
 
 Like title say, 2xx group, report to you, an action successful. Following, you see details about each status.
 
