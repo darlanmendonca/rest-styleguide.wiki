@@ -1,1 +1,2 @@
-Welcome to the rest wiki!
+- Status Code
+  - [2xx](https://github.com/darlanmendonca/rest/wiki/Status-Code-2xx)
